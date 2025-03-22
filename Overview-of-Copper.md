@@ -57,7 +57,7 @@ Built with Flutter Web, ensuring a smooth and responsive user experience.
 Utilizes Azure Functions to securely handle AI requests, keeping API keys protected.
 
 ## 🔗 Related Wiki Pages
-📂 [Application Architecture](https://github.com/your-repo/wiki/Application-Architecture) – How Copper processes and normalizes PCB design files.
+📂 [Application Architecture](https://github.com/Toglefritz/Copper/wiki/Application-Architecture) – How Copper processes and normalizes PCB design files.
 
 📂 [Parsing KiCad PCB Files](https://github.com/your-repo/wiki/Parsing-KiCad-PCB-Files) – How Copper extracts key data from KiCad’s S-Expression format.
 
