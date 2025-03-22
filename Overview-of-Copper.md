@@ -65,10 +65,6 @@ Utilizes Azure Functions to securely handle AI requests, keeping API keys protec
 
 📂 [AI-Powered PCB Analysis](https://github.com/Toglefritz/Copper/wiki/PCB-Design-Analysis-with-Azure-AI-Services) – How Copper creates prompts for LLM-based recommendations.
 
-📂 [Azure OpenAI & API Integration](https://github.com/your-repo/wiki/Azure-OpenAI-Integration) – How Copper sends secure AI requests using Azure Functions.
-
-📂 [User Guide & FAQs](https://github.com/your-repo/wiki/User-Guide-FAQs) – How to upload files, interpret AI feedback, and troubleshoot issues.
-
 ***
 
 🚀 Copper is in active development! Stay tuned for more updates and feature enhancements.
