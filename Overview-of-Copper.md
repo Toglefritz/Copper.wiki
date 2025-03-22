@@ -59,7 +59,7 @@ Utilizes Azure Functions to securely handle AI requests, keeping API keys protec
 ## 🔗 Related Wiki Pages
 📂 [Application Architecture](https://github.com/Toglefritz/Copper/wiki/Application-Architecture) – How Copper processes and normalizes PCB design files.
 
-📂 [Parsing KiCad PCB Files](https://github.com/your-repo/wiki/Parsing-KiCad-PCB-Files) – How Copper extracts key data from KiCad’s S-Expression format.
+📂 [Parsing KiCad PCB Files](https://github.com/Toglefritz/Copper/wiki/Parsing-PCB-Design-Files) – How Copper extracts key data from KiCad’s S-Expression format.
 
 📂 [AI-Powered PCB Analysis](https://github.com/your-repo/wiki/AI-Powered-Analysis) – How Copper creates prompts for LLM-based recommendations.
 
